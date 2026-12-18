@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Aspire-Lakewood Holdings, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Aspire-Lakewood Holdings, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/aspire-lakewood-ir-concept/
+  Styled from the company's own CORPORATE website (https://aspirebiolabs.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Aspire's build uses: 1 molecule hero -> 2 icon grid -> 3 photo split -> 4 news list.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Aspire's build: hero, icon grid, lab-photo split, news list. Photos are the site's own photography, cropped into assets/;
+  assets/logo.png is the company's current lockup (IR page), as the site still shows the old Biopharma logo. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Aspire-Lakewood Holdings, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: homepage hero (hexagon-molecule background, teal Roboto title, letter-spaced bold subline).
+           Facts: Q3 release Nov 25, 2026; 8-K/A Dec 3 (audited Dura FY2025). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="">
+      <div class="hero-panel">
+        <h2>The Parts Drivers Touch. On Every Powertrain.</h2>
+        <p class="hero-desc">Aspire-Lakewood is the parent of Dura Control Systems: shifters, pedals, actuators and control cables for gas, hybrid and electric vehicles.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">$208.9M</p>
+            <p class="d-label">Dura audited revenue, FY2025, before the Aug 2026 acquisition</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Dura by the numbers -->
+    <section class="slide m-stats" data-index="1">
+      <!-- Module: homepage "Aspire Technology" icon grid (pale-blue band, teal line icons, title + muted description).
+           Facts: Q3 release Nov 25, 2026; Aug 19 presentation (via IR page). -->
+      <div class="stats-head">
+        <h2>Dura Control Systems</h2>
+        <p>Engineers and manufactures the part, and owns the patents.</p>
+      </div>
+      <div class="icon-grid">
+        <div class="ig"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M10 5H24L31 12V35H10Z M24 5V12H31 M15 19H26M15 24H26M15 29H22"/></svg><p class="ig-t">310+ Patents</p><p class="ig-d">Held by Dura</p></div>
+        <div class="ig"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 34V18L13 23V18L21 23V18L29 23V8H35V34Z M10 29H14M18 29H22M26 29H30"/></svg><p class="ig-t">11 Plants</p><p class="ig-d">In nine countries</p></div>
+        <div class="ig"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6A14 14 0 1 1 19.9 6 M20 12V20L26 24"/></svg><p class="ig-t">28 Years</p><p class="ig-d">Average tie with its ten largest customers</p></div>
+        <div class="ig"><svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 27V22L10 15H28L34 22V27Z M6 22H34 M12 27A3.5 3.5 0 1 0 12.1 27 M28 27A3.5 3.5 0 1 0 28.1 27"/></svg><p class="ig-t">250 Models</p><p class="ig-d">Vehicle models supplied</p></div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Also in the group -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: homepage "The Future of Medicine" split (lab photo, teal title, grey Roboto body).
+           Facts: 10-K for FY2025 (via IR page): patent-pending sublingual technology; BUZZ BOMB marketing from Jan 2026. -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Illustrative image: a scientist in a laboratory">
+        <figcaption>Illustrative image</figcaption>
+      </figure>
+      <div class="split-card">
+        <h2>Also in the Group: Sublingual Delivery</h2>
+        <ul class="d-list">
+          <li>A patent-pending technology for delivering drugs and supplements under the tongue.
+            <ul class="d-arrows">
+              <li>BUZZ BOMB caffeine stick packs</li>
+              <li>Brand marketing began January 2026</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Recent news -->
+    <section class="slide m-news" data-index="3">
+      <!-- Module: homepage "Recent ... News and Information" list (bold dates, underlined teal links, pale-blue band).
+           Facts: Dec 7 8-K; Nov 25, Sep 8, Aug 10, 2026 releases (via IR page). -->
+      <div class="news">
+        <h2>Recent News</h2>
+        <div class="nw-item"><p class="nw-d">Mon Dec 7th, 2026</p><p class="nw-t">Appointment of Karl Farnsworth as Chief Financial Officer reported</p></div>
+        <div class="nw-item"><p class="nw-d">Wed Nov 25th, 2026</p><p class="nw-t">Third quarter 2026 results: $29.3 million in revenue, the first quarter with Dura</p></div>
+        <div class="nw-item"><p class="nw-d">Tue Sep 8th, 2026</p><p class="nw-t">Corporate name changes to Aspire-Lakewood Holdings, Inc.</p></div>
+        <div class="nw-item"><p class="nw-d">Mon Aug 10th, 2026</p><p class="nw-t">Completion of the Dura acquisition announced</p></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="Aspire-Lakewood Holdings" width="112" height="15">
+    <span id="ticker">NASDAQ:&nbsp;ASBP</span>
+  </header>
+
+  <!-- Slider controls: round teal buttons in the site's heading colour -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Dura"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Sublingual"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: News"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Learn more</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Dura figures are for the business before its Aug 2026 acquisition. Forward-looking statements, incl. Dura&#8217;s integration, customer programs and vehicle volumes. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
